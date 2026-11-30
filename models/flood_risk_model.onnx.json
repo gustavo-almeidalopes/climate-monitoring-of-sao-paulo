@@ -1,10 +1,10 @@
 {
  "format": "onnx",
- "model_version": "202611231817",
+ "model_version": "202611301921",
  "target": "chuva acumulada nas próximas 3h >= 10.0 mm",
  "horizon_hours": 3,
  "heavy_rain_mm": 10.0,
- "decision_threshold": 0.16145107467138617,
+ "decision_threshold": 0.07248365333586172,
  "feature_columns": [
   "precip_1h",
   "precip_lag1",
